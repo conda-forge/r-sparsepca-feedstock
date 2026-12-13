@@ -3,7 +3,7 @@
 
 package:
   name: r-sparsepca
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3bcba776c010e620bc35a76b513646070f8e359eccbfff6284a8e17575a0f72b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
